@@ -1,5 +1,6 @@
 - [General](#general)
 - [Library Repositories](#library-repositories)
+- [Linux Refrerences](#linux-refrerences)
 - [Languages, Formats and Markup](#languages-formats-and-markup)
 - [Client Side APIs](#client-side-apis)
 - [.NET Core API](#net-core-api)
@@ -21,6 +22,8 @@
 - [GDI+ Property Item Descriptions](https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-constant-property-item-descriptions)
 - [Configuration Manager Client WMI Programming](https://msdn.microsoft.com/en-us/library/cc144081.aspx)
 - [Documentation for Visual Studio Code](https://code.visualstudio.com/docs)
+- [.NET Framework Reference Source Code](https://referencesource.microsoft.com/)
+- [Spell Checking](https://www.perrla.com/#/)
 
 ## Library Repositories
 
@@ -29,6 +32,10 @@
 - [cdnjs - The #1 free and open source CDN built to make life easier for developers](https://cdnjs.com/)
 Simple. Fast. Reliable. Content delivery at its finest. cdnjs is a free and open-source CDN service trusted by over 11% of all websites, powered by Cloudflare. We make it faster and easier to load library files on your websites.
 
+## Linux Refrerences
+
+- [7 Methods to identify Disk Partition/FileSystem UUID in Linux](https://www.2daygeek.com/check-partitions-uuid-filesystem-uuid-universally-unique-identifier-linux/)
+
 ## Languages, Formats and Markup
 
 - [Markdown Syntax](https://www.markdownguide.org/cheat-sheet/)
@@ -36,7 +43,9 @@ Simple. Fast. Reliable. Content delivery at its finest. cdnjs is a free and open
 - [XML](http://www.w3.org/TR/xml/)
   - [Namespaces in XML](http://www.w3.org/TR/xml-names/)
   - [XPath](https://www.w3.org/TR/xpath-31/)
-  - [XSLT](https://www.w3.org/TR/xslt-30/)
+  - [XSLT (W3)](https://www.w3.org/TR/xslt-30/)
+  - [XSLT Reference (Microsoft)](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms256069(v=vs.100))
+  - [XSLT Transformations (Microsoft)](https://docs.microsoft.com/en-us/dotnet/standard/data/xml/xslt-transformations)
   - [XSD Part 1: Structures](https://www.w3.org/TR/xmlschema11-1)
   - [XSD Part 2: Datatypes](https://www.w3.org/TR/xmlschema11-2)
 - [HTML5](https://www.w3.org/TR/html5/)
@@ -122,6 +131,7 @@ General introductory overview of Entity Framework Core
 
 ### Testing
 
+- [Unit testing C# with NUnit and .NET Core](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-nunit)
 - [Integration tests in ASP.NET Core | Microsoft Docs](https://docs.microsoft.com/en-us/aspnet/core/test/integration-tests?view=aspnetcore-5.0#test-app-prerequisites)
 Learn how integration tests ensure that an app's components function correctly at the infrastructure level, including the database, file system, and network.
 - [Logging and tracing - .NET Core | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/core/diagnostics/logging-tracing)
@@ -152,6 +162,8 @@ Learn about using Windows Presentation Foundation, an open-source, graphical use
 
 - [Pester](https://pester.dev/docs/quick-start)
 - [Basics of Writing a PowerShell Module with C#, Part 2: Debugging – PowerShell Magazine](https://www.powershellmagazine.com/2014/04/08/basics-of-writing-a-powershell-module-with-c-part-2-debugging/)
+- [Writing Help for PowerShell Cmdlets](https://docs.microsoft.com/en-us/powershell/scripting/developer/help/writing-help-for-windows-powershell-cmdlets?view=powershell-7.1)
+- [Writing Help for PowerShell Modules](https://docs.microsoft.com/en-us/powershell/scripting/developer/help/writing-help-for-windows-powershell-modules?view=powershell-7.1)
 - [CimCmdlets Module - PowerShell | Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/cimcmdlets/?view=powershell-7.1)
 Contains cmdlets that interact with Common Information Model (CIM) Servers like the Windows Management Instrumentation (WMI) service.
 - [HttpClient Class (System.Net.Http) | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/system.net.http.httpclient?view=net-5.0)
@@ -186,6 +198,7 @@ Describes how you can use classes to create your own custom types.
 - [vscode-powershell/launch.json at master · PowerShell/vscode-powershell](https://github.com/PowerShell/vscode-powershell/blob/master/examples/.vscode/launch.json)
 Provides PowerShell language and debugging support for Visual Studio Code - PowerShell/vscode-powershell
 - PowerShell Jobs
+  - [How to Support Jobs](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/how-to-support-jobs?view=powershell-7.1)
   - [about_Job_Details - PowerShell | Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_job_details?view=powershell-7.1)
   Provides details about background jobs on local and remote computers.
   - [about_Jobs - PowerShell | Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_jobs?view=powershell-7.1)
