@@ -1,21 +1,18 @@
-# Development Notes
+- [Search/replace patterns](#searchreplace-patterns)
+  - [Add Working category](#add-working-category)
+  - [Remove Working category](#remove-working-category)
+  - [Add Ignore](#add-ignore)
+  - [Remove Ignore](#remove-ignore)
+  - [Obsolete references](#obsolete-references)
+- [Build Tasks](#build-tasks)
+- [Git Commands](#git-commands)
+  - [Update forked repository from upstream](#update-forked-repository-from-upstream)
+- [MVC Web App CRUD scaffolding](#mvc-web-app-crud-scaffolding)
+- [WPF Desktop App Window MVVM scaffolding](#wpf-desktop-app-window-mvvm-scaffolding)
+- [Creating Dependency Properties for WPF View Models (Desktop App)](#creating-dependency-properties-for-wpf-view-models-desktop-app)
+- [Generating and testing password hashes](#generating-and-testing-password-hashes)
 
-- [Development Notes](#development-notes)
-  - [Search/replace patterns](#searchreplace-patterns)
-    - [Add Working category](#add-working-category)
-    - [Remove Working category](#remove-working-category)
-    - [Add Ignore](#add-ignore)
-    - [Remove Ignore](#remove-ignore)
-    - [Obsolete references](#obsolete-references)
-  - [Build Tasks](#build-tasks)
-  - [Git Commands](#git-commands)
-    - [Update forked repository from upstream](#update-forked-repository-from-upstream)
-  - [MVC Web App CRUD scaffolding](#mvc-web-app-crud-scaffolding)
-  - [WPF Desktop App Window MVVM scaffolding](#wpf-desktop-app-window-mvvm-scaffolding)
-  - [Creating Dependency Properties for WPF View Models (Desktop App)](#creating-dependency-properties-for-wpf-view-models-desktop-app)
-  - [Generating and testing password hashes](#generating-and-testing-password-hashes)
-
-> [Home](Home) | [Setup and Configuration](Setup)
+> [Home](Home) | [Setup and Configuration](Setup%20and%20Configuration)
 
 -------------------------------------------------------
 
@@ -119,4 +116,4 @@ Run the `PasswordHelper.ps1` script to create and testing password hash strings 
 
 -------------------------------------------------------
 
-> [Home](Home) | [Setup and Configuration](Setup)
+> [Home](Home) | [Setup and Configuration](Setup%20and%20Configuration)

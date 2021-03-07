@@ -1,5 +1,3 @@
-# Testing Environment Setup / Install Instructions
-
 ## Initial Setup
 
 1. Download and run the [Visual Studio Code installer for Windows](https://go.microsoft.com/fwlink/?LinkID=534107).
@@ -18,7 +16,7 @@
 
 ## Database Setup
 
-1. Follow the instructions in [](DatabaseSetup) to initialize the database
+1. Follow the instructions in [](Database%20Setup%20Instructions) to initialize the database
 
 -------------------------------------------------------------------
 

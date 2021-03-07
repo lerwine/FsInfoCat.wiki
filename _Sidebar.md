@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Project Page](../projects/2)
-- [Setup and Configuration](Setup)
-- [Development Operations](DevOps)
-- [Resource Links](ResourceLinks)
+- [Setup and Configuration](Setup%20and%20Configuration)
+- [Development Operations](Dev-Ops)
+- [Resource Links](Resource%20Links)

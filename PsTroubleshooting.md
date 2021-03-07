@@ -1,6 +1,4 @@
-# Troubleshooting
-
-## Could not load file or assembly
+# Could not load file or assembly
 
 This usually happens when you are trying to import a module compiled for PowerShell Core from PowerShell Desktop or vice-versa.
 
