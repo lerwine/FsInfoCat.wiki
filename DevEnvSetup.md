@@ -1,6 +1,6 @@
 # Dev Environment Setup and Configuration
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [Development Operations](DevOps.md)
+> [Home](Home) | [Setup and Configuration](Setup) | [Development Operations](DevOps)
 
 ---------------------------------------------------------------------------------------------
 
@@ -100,4 +100,4 @@ dotnet tool install --global Microsoft.Web.LibraryManager.Cli
 
 ---------------------------------------------------------------------------------------------
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [Development Operations](DevOps.md)
+> [Home](Home) | [Setup and Configuration](Setup) | [Development Operations](DevOps)

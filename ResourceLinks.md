@@ -15,7 +15,7 @@
   - [Gists](#gists)
   - [Old Projects](#old-projects)
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md)
+> [Home](Home) | [Setup and Configuration](Setup)
 
 ----------------------------------------------------------------------------------
 
@@ -56,7 +56,7 @@ Get started with Bootstrap, the world’s most popular framework for building re
 - [.NET CLI | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/core/tools/)
 An overview of the .NET CLI and its features.
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -75,7 +75,7 @@ In this tutorial, add more entities and relationships and customize the data mod
 - [Tutorial: Implement inheritance - ASP.NET MVC with EF Core | Microsoft Docs](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/inheritance?view=aspnetcore-5.0)
 This tutorial will show you how to implement inheritance in the data model, using Entity Framework Core in an ASP.NET Core application.
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -105,7 +105,7 @@ Many AngularJS applications require initial data on startup. Here's how you can 
 - [AngularJS – Post data using the \$resource Service in an ASP.NET MVC app](https://www.devcurry.com/2013/07/angularjs-post-data-using-resource.html)
   See how to use a $resource service in AngularJS  to post data to an ASP.NET MVC Controller.
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -119,7 +119,7 @@ Overview of creating and configuring a model with Entity Framework Core
 General introductory overview of Entity Framework Core
 - [c# - How do I use IValidatableObject? - Stack Overflow](https://stackoverflow.com/questions/3400542/how-do-i-use-ivalidatableobject)
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -133,7 +133,7 @@ An introduction to .NET Core logging and tracing.
 - [dotnet-trace diagnostic tool - .NET CLI | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/core/diagnostics/dotnet-trace)
 Learn how to install and use the dotnet-trace CLI tool to collect .NET traces of a running process without the native profiler, by using the .NET EventPipe.
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -147,7 +147,7 @@ This article gives an overview about what Windows Presentation Foundation (WPF) 
 Learn about using Windows Presentation Foundation, an open-source, graphical user interface for Windows, on .NET Core.
 - [c# - How to use System.ComponentModel.DataAnnotations in WPF or Winforms application - Stack Overflow](https://stackoverflow.com/questions/6854759/how-to-use-system-componentmodel-dataannotations-in-wpf-or-winforms-application)
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -206,7 +206,7 @@ Provides PowerShell language and debugging support for Visual Studio Code - Powe
   - [about_Signing - PowerShell | Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_signing?view=powershell-7.1)
   Explains how to sign scripts so that they comply with the PowerShell execution policies.
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------
 
@@ -231,6 +231,6 @@ Provides PowerShell language and debugging support for Visual Studio Code - Powe
 - [Visual Studio Code Toolkit](https://github.com/lerwine/LTEToolkit)
 - [WGU Software 2 Project](https://github.com/lerwine/WguScheduler356334)
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [(top)](#resource-links)
+> [Home](Home) | [Setup and Configuration](Setup) | [(top)](#resource-links)
 
 ----------------------------------------------------------------------------------

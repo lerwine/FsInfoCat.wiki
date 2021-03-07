@@ -5,4 +5,4 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md) | [Production Setup](ProdEnvSetup.md) | [Test Setup](TestEnvSetup.md) | [Development Setup](DevEnvSetup.md)
+> [Home](Home) | [Setup and Configuration](Setup) | [Production Setup](ProdEnvSetup) | [Test Setup](TestEnvSetup) | [Development Setup](DevEnvSetup)

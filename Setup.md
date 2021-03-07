@@ -2,14 +2,14 @@
 
 ## Setup
 
-- [Production Environment Setup](ProdEnvSetup.md)
-- [Testing Environment Setup](TestEnvSetup.md)
-- [Development Environment Setup](DevEnvSetup.md)
+- [Production Environment Setup](ProdEnvSetup)
+- [Testing Environment Setup](TestEnvSetup)
+- [Development Environment Setup](DevEnvSetup)
 
 ## Configuration and Maintentance
 
-- [Development Operations](DevOps.md)
+- [Development Operations](DevOps)
 
 ---------------------------------------------------------------------------------------------
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md)
+> [Home](Home) | [Setup and Configuration](Setup)

@@ -15,7 +15,7 @@
   - [Creating Dependency Properties for WPF View Models (Desktop App)](#creating-dependency-properties-for-wpf-view-models-desktop-app)
   - [Generating and testing password hashes](#generating-and-testing-password-hashes)
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md)
+> [Home](Home) | [Setup and Configuration](Setup)
 
 -------------------------------------------------------
 
@@ -119,4 +119,4 @@ Run the `PasswordHelper.ps1` script to create and testing password hash strings 
 
 -------------------------------------------------------
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md)
+> [Home](Home) | [Setup and Configuration](Setup)

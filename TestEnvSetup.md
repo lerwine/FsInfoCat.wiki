@@ -18,8 +18,8 @@
 
 ## Database Setup
 
-1. Follow the instructions in [](DatabaseSetup.md) to initialize the database
+1. Follow the instructions in [](DatabaseSetup) to initialize the database
 
 -------------------------------------------------------------------
 
-> [Home](../../README.md) | [Setup and Configuration](../README.md)
+> [Home](../../README) | [Setup and Configuration](../README)

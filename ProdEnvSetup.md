@@ -4,4 +4,4 @@
 
 -------------------------------------------------------
 
-> [Home](Home.md) | [Setup and Configuration](Setup.md)
+> [Home](Home) | [Setup and Configuration](Setup)
