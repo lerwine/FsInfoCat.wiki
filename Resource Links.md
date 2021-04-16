@@ -2,10 +2,11 @@
 - [Library Repositories](#library-repositories)
 - [Linux Refrerences](#linux-refrerences)
 - [Languages, Formats and Markup](#languages-formats-and-markup)
+  - [URI](#uri)
   - [XML](#xml)
 - [Client Side APIs](#client-side-apis)
-- [.NET Core API](#net-core-api)
-  - [ASP.NET](#aspnet)
+- [.NET Core API](#-net-core-api)
+  - [ASP.NET](#asp-net)
     - [Client Side](#client-side)
   - [Entity Framework](#entity-framework)
   - [Testing](#testing)
@@ -15,15 +16,6 @@
   - [Security](#security)
 - [Gists](#gists)
 - [Old Projects](#old-projects)
-
-- [The 'mailto' URI Scheme | IETF Tools](https://tools.ietf.org/html/rfc6068)
-- [Representing IPv6 Zone Identifiers in Address Literals and Uniform Resource Identifiers | IETF Tools](https://tools.ietf.org/html/rfc6874)
-- [The "file" URI Scheme | IETF Tools](https://tools.ietf.org/html/rfc8089)
-- [The Netscape XSLT/XPath Reference | MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/XSLT/Transforming_XML_with_XSLT/The_Netscape_XSLT_XPath_Reference)
-- [String - JavaScript | MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String#string_primitives_and_string_objects)
-- [URLs | URL - Living Standard](https://url.spec.whatwg.org/)
-- [URLs and Fetching Resources | HTML Living Standard](https://html.spec.whatwg.org/multipage/urls-and-fetching.html#urls)
-- [ECMAScript® 2022 Language Specification | TC39](https://tc39.es/ecma262/#sec-ecmascript-language-lexical-grammar-literals)
 
 ## General
 
@@ -49,7 +41,17 @@
 - [Markdown Syntax](https://www.markdownguide.org/cheat-sheet/)
 - [Writing a T4 Text Template | Microsoft Docs](https://docs.microsoft.com/en-us/visualstudio/modeling/writing-a-t4-text-template?view=vs-2019)
 - [HTML5](https://www.w3.org/TR/html5/)
+- [URLs and Fetching Resources | HTML Living Standard](https://html.spec.whatwg.org/multipage/urls-and-fetching.html#urls)
+- [String - JavaScript | MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String#string_primitives_and_string_objects)
+- [ECMAScript® 2022 Language Specification | TC39](https://tc39.es/ecma262/#sec-ecmascript-language-lexical-grammar-literals)
+
+### URI
+
 - [Uniform Resource Identifier (URI): Generic Syntax | IETF Tools](https://tools.ietf.org/html/rfc3986)
+- [The 'mailto' URI Scheme | IETF Tools](https://tools.ietf.org/html/rfc6068)
+- [Representing IPv6 Zone Identifiers in Address Literals and Uniform Resource Identifiers | IETF Tools](https://tools.ietf.org/html/rfc6874)
+- [The "file" URI Scheme | IETF Tools](https://tools.ietf.org/html/rfc8089)
+- [URLs | URL - Living Standard](https://url.spec.whatwg.org/)
 
 ### XML
 
@@ -57,8 +59,8 @@
 - [Namespaces in XML](http://www.w3.org/TR/xml-names/)
 - [XPath](https://www.w3.org/TR/xpath-31/)
 - [XSLT (W3)](https://www.w3.org/TR/xslt-30/)
-- [XSLT Reference | Microsoft Docs](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms256069(v=vs.100))
-- 
+- [The Netscape XSLT/XPath Reference | MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/XSLT/Transforming_XML_with_XSLT/The_Netscape_XSLT_XPath_Reference)
+- [XSLT Reference | Microsoft Docs](https://docs.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms256069(v=vs.100)
 - [XSLT Transformations | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/standard/data/xml/xslt-transformations)
 - [XSD Part 1: Structures](https://www.w3.org/TR/xmlschema11-1)
 - [XSD Part 2: Datatypes](https://www.w3.org/TR/xmlschema11-2)
@@ -153,10 +155,10 @@
  Contains cmdlets that interact with Common Information Model (CIM) Servers like the Windows Management Instrumentation (WMI) service.
 - [HttpWebRequest Class (System.Net) | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/system.net.httpwebrequest?view=net-5.0)
  Provides an HTTP-specific implementation of the WebRequest class.
-- [JavaScriptSerializer.Serialize Method (System.Web.Script.Serialization) | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/system.web.script.serialization.javascriptserializer.serialize?view=netframework-4.8)
- Converts an object to a JSON string.
 - [JsonContent Class (System.Net.Http.Json) | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/system.net.http.json.jsoncontent?view=net-5.0)
  Provides HTTP content based on JSON.
+- [JavaScriptSerializer.Serialize Method (System.Web.Script.Serialization) | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/system.web.script.serialization.javascriptserializer.serialize?view=netframework-4.8)
+ Converts an object to a JSON string.
 - [JsonSerializer.Serialize Method (System.Text.Json) | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/system.text.json.jsonserializer.serialize?view=net-5.0)
  Converts the value of a specified type into a JSON string.
 - [Microsoft.PowerShell.Archive Module - PowerShell | Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.archive/?view=powershell-7.1)
