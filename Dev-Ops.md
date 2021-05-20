@@ -87,6 +87,9 @@ git pull --tags origin main
 git fetch upstream
 git merge upstream/main
 git push origin main:main
+cd wiki
+git pull origin master
+git fetch
 ```
 
 ## MVC Web App CRUD scaffolding
