@@ -1,18 +1,21 @@
-## Initial Setup
+## Software Components
 
-1. Download and run the [Visual Studio Code installer for Windows](https://go.microsoft.com/fwlink/?LinkID=534107).
-   - [Reference Page](https://code.visualstudio.com/docs/setup/setup-overview)
-2. Download and install [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download)
-   - If Visual Studio Code was running, you should restart it after intalling the .NET Core SDK.
-   - [Reference Page](https://code.visualstudio.com/docs/languages/dotnet)
-3. Open Visual Studio Code and Install C# Extension from Microsoft:
-   1. Click on Extensions Listing button ![Extensions Button](./img/ExtensionsButton.png)
-   2. Look for the C# extension and click 'Install' button if it is shown ![alt](./img/CsExtension.png).
-    - [Reference Page](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
-4. Restart Visual Studio Code.
-5. Clone the repository (<https://github.com/lerwine/FsInfoCat.git>) locally, and open the folder in Visual Studio Code (*File* &rArr; *Open Folder...*).
-6. Add missing dependencies.
-   - As the project is loaded, watch for the alerts for missing dependencies. Alternative, you can click on alert icon on the lower left corner ![Alert Icon](img/AlertIcon.png) to see if there are any. If there are alerts for missing dependencies, click on the link to add those missing dependencies.
+Download and install the following software (compatible future versions may work as well):
+1. [Microsoft .NET 5.0 SDK](https://dotnet.microsoft.com/download)
+2. [PowerShell 7](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell)
+3. [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
+    a. Install [Extension Manager](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.ExtensionManager2019) extension.
+    b. Using the Extension Manager, import the file [Resources/Config/extensions.vsext](../../Resources/Config/extensions.vsext),
+        which installs the following extensions:
+        - Azure Data Lake and Stream Analytics Tools
+        - GhostDoc Community
+        - GitHub Extension for Visual Studio
+        - Microsoft Visual Studio Installer Projects
+        - SQLite and SQL Server Compact Toolbox
+
+## Warning - Incomplete
+
+The remainder of this document needs to be updated...
 
 ## Database Setup
 
