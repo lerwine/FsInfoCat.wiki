@@ -49,7 +49,13 @@
 ### Obsolete references
 
 ```regex
-\[Obsolete(\(("[^"]*")?\))?\]
+\[(System\.)?Obsolete(\(("[^"]*")?\))?\]
+```
+
+### Not Implemented
+
+```regex
+throw new (System\.)?NotImplementedException\(
 ```
 
 ## Build Tasks
