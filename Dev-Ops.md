@@ -4,6 +4,14 @@
   - [Add Ignore](#add-ignore)
   - [Remove Ignore](#remove-ignore)
   - [Obsolete references](#obsolete-references)
+  - [Dependency Property Refactor #1](#dependency-property-refactor-1)
+  - [Dependency Property Refactor #1b](#dependency-property-refactor-1b)
+  - [Dependency Property Refactor #2](#dependency-property-refactor-2)
+  - [Dependency Property Refactor #2b](#dependency-property-refactor-2b)
+  - [Dependency Property Refactor #3](#dependency-property-refactor-3)
+  - [Dependency Property Refactor #3b](#dependency-property-refactor-3b)
+  - [Dependency Property Refactor #4](#dependency-property-refactor-4)
+  - [Dependency Property Refactor #4b](#dependency-property-refactor-4b)
 - [Build Tasks](#build-tasks)
 - [Git Commands](#git-commands)
   - [Update forked repository from upstream](#update-forked-repository-from-upstream)
@@ -20,36 +28,244 @@
 
 ### Add Working category
 
-```regex
+```re
 \[Test,\s+Property\("Priority",\s+(\d+)\)(,\s+Ignore(\(("[^"]*")?\))?,)?\]
 [Test, Property("Priority", $1)$2, NUnit.Framework.Category("Working")]
 ```
 
 ### Remove Working category
 
-```regex
+```re
 \[Test, Property\("Priority",\s+(\d+)\)(,\s+Ignore(\(("[^"]*")?\))?,)?\s+NUnit.Framework.Category\("Working"\)\]
 [Test, Property("Priority", $1)$2]
 ```
 
 ### Add Ignore
 
-```regex
+```re
 \[Test,\s+Property\("Priority",\s+(\d+)\)(,\s+NUnit.Framework.Category\("Working"\))?\]
 [Test, Property("Priority", $1), Ignore$2]
 ```
 
 ### Remove Ignore
 
-```regex
+```re
 \[Test, Property\("Priority",\s+(\d+)\),\s+Ignore(,\s+NUnit.Framework.Category\("Working"\))?\]
 [Test, Property("Priority", $1)$2]
 ```
 
 ### Obsolete references
 
-```regex
+```re
 \[Obsolete(\(("[^"]*")?\))?\]
+```
+
+### Dependency Property Refactor #1
+
+With generic entity type, string type, and no change call-back
+
+```re
+DependencyProperty\.Register\(nameof\((\w+)\),[\s\r\n]*typeof\(string\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(("[^"]*"|null|\w+\.\w+)\)\);[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Owner Class Name
+$3:
+    Entity Type Name (generic)
+$4:
+    Default Value
+$5:
+    New Line
+$6
+    Indent
+
+```text
+ColumnPropertyBuilder<string, $2<$3>>$5$6    .Register(nameof(IVolumeListItemWithFileSystem.$1))$5$6    .DefaultValue($4)$5$6    .AsReadWrite();$5$5$6
+```
+
+### Dependency Property Refactor #1b
+
+With generic entity type, string type, and no change call-back
+
+```re
+DependencyProperty\.RegisterReadOnly\(nameof\((\w+)\),[\s\r\n]*typeof\(string\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(("[^"]*"|null|\w+\.\w+)\)\);[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Owner Class Name
+$3:
+    Entity Type Name (generic)
+$4:
+    Default Value
+$5:
+    New Line
+$6
+    Indent
+
+```text
+ColumnPropertyBuilder<string, $2<$3>>$5$6    .Register(nameof(IVolumeListItemWithFileSystem.$1))$5$6    .DefaultValue($4)$5$6    .AsReadOnly();$5$5$6
+```
+
+### Dependency Property Refactor #2
+
+With generic entity type and no change call-back (not intended for strings)
+
+```re
+DependencyProperty\.Register\(nameof\((\w+)\),[\s\r\n]*typeof\((\w+\??)\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(((?:\w+\.)?\w+|default\(\w+\))\)\);[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Property Type
+$3:
+    Owner Class Name
+$4:
+    Entity Type Name (generic)
+$5:
+    Default Value
+$6:
+    New Line
+$7
+    Indent
+
+```text
+ColumnPropertyBuilder<$2, $3<$4>>$6$7    .Register(nameof(IVolumeListItemWithFileSystem.$1))$6$7    .DefaultValue($5)$6$7    .AsReadWrite();$6$6$7
+```
+
+### Dependency Property Refactor #2b
+
+With generic entity type and no change call-back (not intended for strings)
+
+```re
+DependencyProperty\.RegisterReadOnly\(nameof\((\w+)\),[\s\r\n]*typeof\((\w+\??)\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(((?:\w+\.)?\w+|default\(\w+\))\)\);[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Property Type
+$3:
+    Owner Class Name
+$4:
+    Entity Type Name (generic)
+$5:
+    Default Value
+$6:
+    New Line
+$7
+    Indent
+
+```text
+ColumnPropertyBuilder<$2, $3<$4>>$6$7    .Register(nameof(IVolumeListItemWithFileSystem.$1))$6$7    .DefaultValue($5)$6$7    .AsReadOnly();$6$6$7
+```
+
+### Dependency Property Refactor #3
+
+With generic entity type and string value type
+
+```re
+DependencyProperty\.Register\(nameof\((\w+)\),[\s\r\n]*typeof\(string\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(("[^"]*"|null|\w+\.\w+),[\s\r\n]*[^=]+=>[\s\r\n]*\([^)]+\)\??\.On\w+\((?:\S+\s+as\s+string,[\s\r\n]*\S+\s+as\s+string|\([^)]+\)[^()]+\([^)]+\)[^)]+)\){3};[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Owner Class Name
+$3:
+    Entity Type Name (generic)
+$4:
+    Default Value
+$5:
+    NewLine
+$6:
+    Indent
+
+```text
+ColumnPropertyBuilder<string, $2<$3>>$5$6    .RegisterEntityMapped<$3>(nameof(IVolumeListItemWithFileSystem.$1))$5$6    .DefaultValue($4)$5$6    .OnChanged((d, oldValue, newValue) => (d as $2<$3>)?.On$1PropertyChanged(oldValue, newValue))$5$6    .CoerseWith(NonWhiteSpaceOrEmptyStringCoersion.Default).AsReadWrite();$5$5$6
+```
+
+### Dependency Property Refactor #3b
+
+With generic entity type and string value type
+
+```re
+DependencyProperty\.RegisterReadOnly\(nameof\((\w+)\),[\s\r\n]*typeof\(string\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(("[^"]*"|null|\w+\.\w+),[\s\r\n]*[^=]+=>[\s\r\n]*\([^)]+\)\??\.On\w+\((?:\S+\s+as\s+string,[\s\r\n]*\S+\s+as\s+string|\([^)]+\)[^()]+\([^)]+\)[^)]+)\){3};[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Owner Class Name
+$3:
+    Entity Type Name (generic)
+$4:
+    Default Value
+$5:
+    NewLine
+$6:
+    Indent
+
+```text
+ColumnPropertyBuilder<string, $2<$3>>$5$6    .RegisterEntityMapped<$3>(nameof(IVolumeListItemWithFileSystem.$1))$5$6    .DefaultValue($4)$5$6    .OnChanged((d, oldValue, newValue) => (d as $2<$3>)?.On$1PropertyChanged(oldValue, newValue))$5$6    .CoerseWith(NonWhiteSpaceOrEmptyStringCoersion.Default).AsReadOnly();$5$5$6
+```
+
+### Dependency Property Refactor #4
+
+With generic entity type, not intended for strings
+
+```re
+DependencyProperty\.Register\(nameof\((\w+)\),[\s\r\n]*typeof\((\w+\??)\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(((?:\w+\.)?\w+|default\(\w+\)),[\s\r\n]*\([^),]+,[^),]+\)[\s\r\n]*=>[\s\r\n]*\([^)]+\)\??\.On\w+\(\([^)]+\)[^()]+\([^)]+\)[^)]+\){3};[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Property Type
+$3:
+    Owner Class Name
+$4:
+    Entity Type Name (generic)
+$5:
+    Default Value
+$6:
+    New Line
+$7:
+    Indent
+
+```text
+ColumnPropertyBuilder<$2, $3<$4>>$6$7    .RegisterEntityMapped<$4>(nameof(IVolumeListItemWithFileSystem.$1))$6$7    .DefaultValue($5)$6$7    .OnChanged((d, oldValue, newValue) => (d as $3<$4>)?.On$1PropertyChanged(oldValue, newValue))$6$7    .AsReadWrite();$6$6$7
+```
+
+### Dependency Property Refactor #4b
+
+With generic entity type, not intended for strings
+
+```re
+DependencyProperty\.RegisterReadOnly\(nameof\((\w+)\),[\s\r\n]*typeof\((\w+\??)\),[\s\r\n]*typeof\(([^)<]+)<(\w+)>\),[\s\r\n]*new[\s\r\n]PropertyMetadata\(((?:\w+\.)?\w+|default\(\w+\)),[\s\r\n]*\([^),]+,[^),]+\)[\s\r\n]*=>[\s\r\n]*\([^)]+\)\??\.On\w+\(\([^)]+\)[^()]+\([^)]+\)[^)]+\){3};[ \t]*(\r?\n)[\r\n]*([ \t]+)
+```
+
+$1:
+    Property Name
+$2:
+    Property Type
+$3:
+    Owner Class Name
+$4:
+    Entity Type Name (generic)
+$5:
+    Default Value
+$6:
+    New Line
+$7:
+    Indent
+
+```text
+ColumnPropertyBuilder<$2, $3<$4>>$6$7    .RegisterEntityMapped<$4>(nameof(IVolumeListItemWithFileSystem.$1))$6$7    .DefaultValue($5)$6$7    .OnChanged((d, oldValue, newValue) => (d as $3<$4>)?.On$1PropertyChanged(oldValue, newValue))$6$7    .AsReadOnly();$6$6$7
 ```
 
 ## Build Tasks
