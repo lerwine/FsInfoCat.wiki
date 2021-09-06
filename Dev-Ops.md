@@ -4,6 +4,7 @@
   - [Add Ignore](#add-ignore)
   - [Remove Ignore](#remove-ignore)
   - [Obsolete references](#obsolete-references)
+  - [Not Implemented](#not-implemented)
   - [Dependency Property Refactor #1](#dependency-property-refactor-1)
   - [Dependency Property Refactor #1b](#dependency-property-refactor-1b)
   - [Dependency Property Refactor #2](#dependency-property-refactor-2)
@@ -56,8 +57,14 @@
 
 ### Obsolete references
 
-```re
-\[Obsolete(\(("[^"]*")?\))?\]
+```regex
+\[(System\.)?Obsolete(\(("[^"]*")?\))?\]
+```
+
+### Not Implemented
+
+```regex
+throw new (System\.)?NotImplementedException\(
 ```
 
 ### Dependency Property Refactor #1
