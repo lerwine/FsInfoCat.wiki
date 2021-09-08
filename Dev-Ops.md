@@ -5,6 +5,10 @@
   - [Remove Ignore](#remove-ignore)
   - [Obsolete references](#obsolete-references)
   - [Not Implemented](#not-implemented)
+  - [Add command to markup](#add-command-to-markup)
+  - [Add Attribute to markup](#add-attribute-to-markup)
+  - [Replace attribute](#replace-attribute)
+  - [Textbox To Label](#textbox-to-label)
   - [Dependency Property Refactor #1](#dependency-property-refactor-1)
   - [Dependency Property Refactor #1b](#dependency-property-refactor-1b)
   - [Dependency Property Refactor #2](#dependency-property-refactor-2)
@@ -57,14 +61,54 @@
 
 ### Obsolete references
 
-```regex
+```re
 \[(System\.)?Obsolete(\(("[^"]*")?\))?\]
 ```
 
 ### Not Implemented
 
-```regex
+```re
 throw new (System\.)?NotImplementedException\(
+```
+
+### Add command to markup
+
+```re
+<Button(?=\s)(((?!\s+(Style|Command)=)\s+[^\s/="]+="[^"]+")*\s+Style="\{DynamicResource SyncDisabledButton\}"((?!\s+Command=)\s+[^\s/="]+="[^"]+")*)\s*/>
+```
+
+```text
+<Button$1 Command="{Binding SynchronizeNowCommand}"/>
+```
+
+### Add Attribute to markup
+
+```re
+<Button(?=(?:(?!\s+Style=)\s+[^\s/="]+="[^"]+")*\s+Style="\{DynamicResource SyncDisabledButton\}")((?:(?!\s+ToolTip=)\s+[^\s/="]+="[^"]+")+)\s*/>
+```
+
+```text
+<Button$1 ToolTip="Synchronization disabled - no remote connection configured."/>
+```
+
+### Replace attribute
+
+```re
+<Button(?=(?:(?!\s+Style=)\s+[^\s/="]+="[^"]+")*\s+Style="\{DynamicResource SyncDisabledButton\}")((?:(?!\s+ToolTip=)\s+[^\s/="]+="[^"]+")*\s+)ToolTip="(?!Synchronization disabled - no remote connection configured\x")[^"]*"((?:\s+[^\s/="]+="[^"]+")*\s*/>)
+```
+
+```text
+<Button$1ToolTip="Synchronization disabled - no remote connection configured."$2
+```
+
+### Textbox To Label
+
+```re
+([\s\r\n]+)<TextBox Style="[^"]+" ToolTip="" Text="\{Binding (\w+)\}"/>
+```
+
+```text
+$1<Label Padding="{DynamicResource DefaultSpacingTopLeft}" Content="$2"/>$1<TextBox Margin="{DynamicResource DefaultSpacingLeft}" Style="{DynamicResource MultiLineReadOnlyValueTextBox}" Text="{Binding $2}"/>
 ```
 
 ### Dependency Property Refactor #1
