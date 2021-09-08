@@ -5,6 +5,10 @@
   - [Remove Ignore](#remove-ignore)
   - [Obsolete references](#obsolete-references)
   - [Not Implemented](#not-implemented)
+  - [Matching parantheses](#matching-parantheses)
+  - [Matching braces](#matching-braces)
+  - [Remove converter from binding](#remove-converter-from-binding)
+  - [Remove bound attribute](#remove-bound-attribute)
   - [Add command to markup](#add-command-to-markup)
   - [Add Attribute to markup](#add-attribute-to-markup)
   - [Replace attribute](#replace-attribute)
@@ -69,6 +73,30 @@
 
 ```re
 throw new (System\.)?NotImplementedException\(
+```
+
+### Matching parantheses
+
+```re
+^[^()]*(?>(?>(?'open'\()[^()]*)+(?>(?'-open'\))[^()]*)+)+(?(open)(?!))$
+```
+
+### Matching braces
+
+```re
+[^{}]*(?>(?>(?'open'\{)[^{}]*)+(?>(?'-open'\})[^{}]*)+)*(?(open)(?!))
+```
+
+### Remove converter from binding
+
+```re
+(\s*,\s*)?Converter=[^",{}]*(?>(?>(?'open'\{)[^",{}]*)+(?>(?'-open'\})[^",{}]*)+)*(?(open)(?!))\s*
+```
+
+### Remove bound attribute
+
+```re
+[\s\r\n]+(?!Text|Content|Checked|Margin|Padding)\w+="\{Binding (?!(ElementName|RelativeSource)=)[^"{}]+(?>(?>(?'open'\{)[^{}]*)+(?>(?'-open'\})[^{}]*)+)*(?(open)(?!))\}"
 ```
 
 ### Add command to markup
