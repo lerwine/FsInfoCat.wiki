@@ -129,6 +129,14 @@ throw new (System\.)?NotImplementedException\(
 <Button$1ToolTip="Synchronization disabled - no remote connection configured."$2
 ```
 
+```re
+(<Page(?:Function)?(?:(?![\s\r\n]+Title=)[\s\r\n]+[^\s/="]+="[^"]+")*[\s\r\n]+)Title="([^"]+)"
+```
+
+```text
+$1WindowTitle="$2"
+```
+
 ### Textbox To Label
 
 ```re
