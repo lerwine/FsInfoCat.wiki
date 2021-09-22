@@ -137,6 +137,22 @@ throw new (System\.)?NotImplementedException\(
 $1WindowTitle="$2"
 ```
 
+```re
+((?:\r\n?|\n)[^\S\r\n]+)internal\s+static\s+void\s+OnBuildEntity\(EntityTypeBuilder<(\w+)>\s+builder\)\s+=>\s+builder\.ToView\(VIEW_NAME\);(?![\s\r\n]+_)
+```
+
+```text
+$1internal static void OnBuildEntity(EntityTypeBuilder<$2> builder)$1{$1    _ = builder.ToView(VIEW_NAME).HasKey(nameof(Id));$1    _ = builder.Property($3$1}
+```
+
+```re
+=>\s+builder\.ToView\(VIEW_NAME\);(?![\s\r\n]+_)
+```
+
+```text
+=> builder.ToView(VIEW_NAME).HasKey(nameof(Id));
+```
+
 ### Textbox To Label
 
 ```re
