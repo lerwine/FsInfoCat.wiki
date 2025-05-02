@@ -8,7 +8,6 @@
 
 - [Microsoft .NET SDK 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 - [PowerShell Core](https://github.com/powershell/powershell)
-- [Pester](https://pester.dev)
 - [SQLite](https://www.sqlite.org/download.html)
 - [Microsoft Visual Studio Code](https://code.visualstudio.com)
 
@@ -22,7 +21,39 @@ dotnet tool install --global dotnet-aspnet-codegenerator --version 3.1.4
 dotnet tool install --global Microsoft.Web.LibraryManager.Cli
 ```
 
-### 3. Initialize local repository
+### 3. Install / Upgrade Pester
+
+> The instructions in this section are adapted from the [Install Instructions on Pester's website](https://pester.dev/docs/introduction/installation).
+
+Before upgrading Pester, check to see if you are already running version 5 (or later). Open Terminal in VS Code (Ctrl+\`) and run the following command:
+
+```powershell
+(Get-Module -ListAvailable -Name 'Pester') | Select-Object -ExpandProperty 'Version'
+```
+
+#### Upgrading from version 3
+
+Open PowerShell as administrator and run the following commands:
+
+```powershell
+$module = "$($env:ProgramFiles)\WindowsPowerShell\Modules\Pester";
+takeown /F $module /A /R
+icacls $module /reset
+icacls $module /grant "*S-1-5-32-544:F" /inheritance:d /T
+Remove-Item -Path $module -Recurse -Force -Confirm:$false
+Install-Module -Name Pester -Force -SkipPublisherCheck
+```
+
+#### Upgrading from version 4
+
+Open PowerShell as administrator and run the following commands:
+
+```powershell
+Uninstall-Module -Name Pester -Force -ErrorAction Stop
+Install-Module -Name Pester -Force -SkipPublisherCheck
+```
+
+### 4. Initialize local repository
 
 1. Create local repository of [FsInfoCat](https://github.com/lerwine/FsInfoCat) solution.
 2. In Visual Studio Code, open the FsInfoCat solution, click on Extensions Listing button ![Extensions Button](./img/ExtensionsButton.png), install recommended extensions
