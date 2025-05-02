@@ -19,7 +19,7 @@ The remainder of this document needs to be updated...
 
 ## Database Setup
 
-1. Follow the instructions in the [Database Setup Instructions Page](Database%20Setup%20Instructions) to initialize the database.
+1. Follow the instructions in the [Database Setup Instructions Page](Database-Setup-Instructions) to initialize the database.
 
 ### Configure Authentication
 

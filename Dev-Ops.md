@@ -1,3 +1,5 @@
+> [Home](Home) &rArr; [Setup and Configuration](Setup-and-Configuration) | [Development Environment Setup](Dev-Environment-Setup-and-Configuration)
+
 - [Search/replace patterns](#searchreplace-patterns)
   - [Add Working category](#add-working-category)
   - [Remove Working category](#remove-working-category)
@@ -25,9 +27,7 @@
   - [Update forked repository from upstream](#update-forked-repository-from-upstream)
 - [Generating and testing password hashes](#generating-and-testing-password-hashes)
 
-> [Home](Home) | [Setup and Configuration](Setup%20and%20Configuration)
-
--------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Search/replace patterns
 
@@ -385,6 +385,6 @@ git fetch
 
 Run the `PasswordHelper.ps1` script to create and testing password hash strings that are compatible with those stored in the database.
 
--------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
 
-> [Home](Home) | [Setup and Configuration](Setup%20and%20Configuration)
+> [Home](Home) &rArr; [Setup and Configuration](Setup-and-Configuration) | [Development Environment Setup](Dev-Environment-Setup-and-Configuration)
