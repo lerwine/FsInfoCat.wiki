@@ -17,8 +17,8 @@ From Visual Studio Code, open a terminal (Ctrl+\`) and run the following command
 
 ```powershell
 dotnet tool install --global dotnet-ef
-dotnet tool install --global dotnet-aspnet-codegenerator --version 3.1.4
-dotnet tool install --global Microsoft.Web.LibraryManager.Cli
+dotnet tool install --global dotnet-aspnet-codegenerator
+dotnet tool install --global dotnet-outdated-tool
 ```
 
 ### 3. Install / Upgrade Pester
