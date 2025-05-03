@@ -11,6 +11,14 @@
 - [SQLite](https://www.sqlite.org/download.html)
 - [Microsoft Visual Studio Code](https://code.visualstudio.com)
 
+#### Optional Applications
+
+The following are applications that are not required, but can be helpful for development and troubleshooting:
+
+- [DB Browser for SQLite](https://sqlitebrowser.org/dl)
+- [GitHub Desktop](https://github.com/apps/desktop)
+- [CodeQL CLI](https://docs.github.com/en/code-security/codeql-cli)
+
 ### 2. Global Tools setup
 
 From Visual Studio Code, open a terminal (Ctrl+\`) and run the following commands:
@@ -56,14 +64,8 @@ Install-Module -Name Pester -Force -SkipPublisherCheck
 ### 4. Initialize local repository
 
 1. Create local repository of [FsInfoCat](https://github.com/lerwine/FsInfoCat) solution.
-2. In Visual Studio Code, open the FsInfoCat solution, click on Extensions Listing button ![Extensions Button](./img/ExtensionsButton.png), install recommended extensions
-
-### Optional Applications
-
-The following are applications that are not required, but can be helpful for development and troubleshooting:
-
-- [DB Browser for SQLite](https://sqlitebrowser.org/dl)
-- [GitHub Desktop](https://github.com/apps/desktop)
+2. In Visual Studio Code, open the FsInfoCat solution, click on Extensions Listing button ![Extensions Button](./img/ExtensionsButton.png), install recommended extensions.
+   - [CodeQL for VS Code](https://docs.github.com/en/code-security/codeql-for-vs-code) is optional if you haven't installed CodeQL CLI.
 
 ------------------------------------------------------------------------------------------------------------
 
