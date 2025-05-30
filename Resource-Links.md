@@ -35,6 +35,7 @@
 - [CodeQL](https://codeql.github.com/docs/)
   - [QL language reference](https://codeql.github.com/docs/ql-language-reference/)
   - [CodeQL standard library for C#](https://codeql.github.com/codeql-standard-libraries/csharp/)
+    - [Example queries for C#](https://github.com/github/codeql/tree/main/csharp/ql/examples)
   - [About code scanning with CodeQL](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql)
 
 ## Graphics
