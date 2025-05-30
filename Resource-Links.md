@@ -7,6 +7,7 @@
   - [XML](#xml)
 - [Client Side APIs](#client-side-apis)
 - [.NET Core API](#net-core-api)
+  - [C#](#c)
   - [Entity Framework](#entity-framework)
     - [EF6](#ef6)
   - [Testing](#testing)
@@ -28,6 +29,13 @@
 - [.NET Framework Reference Source Code](https://referencesource.microsoft.com/)
 - [Crawl your Android device attached via usb with PowerShell | GitHub Gist](https://gist.github.com/cveld/8fa339306f8504095815)
 - [Spell Checking](https://www.perrla.com/#/)
+- [Mermaid Diagramming and Charting](https://mermaid.js.org/intro)
+  - [Class Diagrams in Mermaid](https://mermaid.js.org/syntax/classDiagram.html)
+  - [Entity Diagrams in Mermaid](https://mermaid.js.org/syntax/entityRelationshipDiagram.html)
+- [CodeQL](https://codeql.github.com/docs/)
+  - [QL language reference](https://codeql.github.com/docs/ql-language-reference/)
+  - [CodeQL standard library for C#](https://codeql.github.com/codeql-standard-libraries/csharp/)
+  - [About code scanning with CodeQL](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql)
 
 ## Graphics
 
@@ -88,6 +96,11 @@
 - [.NET API browser | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/?view=netcore-3.1)
 - [.NET CLI | Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/core/tools/)
  An overview of the .NET CLI and its features.
+
+### C\#
+
+- [Annex D Documentation comments](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments)
+- [Generate XML API documentation comments](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/)
 
 ### Entity Framework
 
